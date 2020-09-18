@@ -1,0 +1,4 @@
+# Bloatbot Commands
+
+*say <message>
+
