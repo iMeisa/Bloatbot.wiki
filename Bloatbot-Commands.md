@@ -1,4 +1,7 @@
-## All commands start with '*'
+## Basic commands
+
+All commands start with *
+
 \<\> = required
 
 [] = optional
