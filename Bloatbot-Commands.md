@@ -1,5 +1,3 @@
-## Basic commands
-
 All commands start with *
 
 \<\> = required
@@ -7,7 +5,7 @@ All commands start with *
 [] = optional
 
 
-***
+## Basic commands
 
 `ask <message>`
 > Ask any "yes" or "no" question and receive an answer like from an 8ball
