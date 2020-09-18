@@ -1,4 +1,4 @@
 # Bloatbot Commands
 
-*say <'message'>
+*say \<message\>
 
