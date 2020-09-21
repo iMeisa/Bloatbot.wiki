@@ -5,7 +5,7 @@ All commands start with *
 [] = optional
 
 
-## Basic commands
+## General commands
 
 `ask <message>`
 > Ask any "yes" or "no" question and receive an answer like from an 8ball
@@ -16,6 +16,9 @@ All commands start with *
 `hi`
 > Bloatbot: o/ \<Your Name\>
 
+`invite`
+> Gives Bloatbot invite link
+
 `loop <message>`
 > Send message 5 times in a row
 
@@ -24,6 +27,9 @@ All commands start with *
 
 `poke`
 > Bloatbot: *poke
+
+`poll 'question' 'option1' 'option2' ['option3'] ['option4']`
+> Creates a poll with up to 4 options
 
 `protest`
 > Angry as fuk
@@ -40,4 +46,17 @@ All commands start with *
 `version`
 > Displays current Bloatbot version
 
+## osu! API commands
 
+`r [username]`
+> Shows the stats of your most recent osu! play
+> If username left blank, your nickname will be used instead
+
+`r -b [username]`
+> Shows only beatmap info of your most recent play
+
+`r -a [username]`
+> Combines both above
+
+`c [username]`
+> Displays best play of the most recent play shown in chat (with *r command) from the specified player
